@@ -1,4 +1,4 @@
-Beetle 1974 16.000,- <br>
+Beetle 1974 t.w.v. 16.000,- <br>
 golf 6 t.w.v. 40.000,- <br>
 golf 7 gti t.w.v. 45.000,- <br>
 Nissan qashqai t.w.v. 60.000,- <br>
