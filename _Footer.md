@@ -11,7 +11,6 @@ zx10R t.w.v. 95.000,-<br>
 Aston Martin DBS t.w.v. 100000,- <br>
 Porsche Carrera 1973 t.w.v. 115.000,-<br>
 E63 AMG t.w.v. 130.000,- <br>
-Redeye t.w.v. 130.000,-<br>
 Giulia GTM t.w.v. 180.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
 Porsche Carrera1973 t.w.v. 250.000,-<br>
