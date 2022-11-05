@@ -3,6 +3,7 @@ Mazda MX-5 t.w.v. 25.000,-<br>
 golf 6 t.w.v. 40.000,- <br>
 golf 7 gti t.w.v. 45.000,- <br>
 Nissan qashqai t.w.v. 60.000,- <br>
+Peugeot 205 Turbo 16 t.w.v. 65.000.-<br>
 Seat Ibiza 2022 t.w.v. 80000,- <br>
 bmws19 t.w.v. 80.000,-<br>
 BMW M5 E34 t.w.v. 90000,- <br>
