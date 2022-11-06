@@ -2,7 +2,8 @@ Beetle 1974 t.w.v. 16.000,- <br>
 Mazda MX-5 t.w.v. 25.000,-<br>
 golf 6 t.w.v. 40.000,- <br>
 golf 7 gti t.w.v. 45.000,- <br>
-Nissan qashqai t.w.v. 60.000,- <br>
+2015 Ford Mustang GT t.w.v. 60.000,- <br>
+Nissan qashqai t.w.v. 55.000,- <br>
 Peugeot 205 Turbo 16 t.w.v. 65.000.-<br>
 Seat Ibiza 2022 t.w.v. 80000,- <br>
 bmws19 t.w.v. 80.000,-<br>
@@ -13,6 +14,7 @@ Porsche Carrera 1973 t.w.v. 115.000,-<br>
 E63 AMG t.w.v. 130.000,- <br>
 Giulia GTM t.w.v. 180.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
+Toyota Supra t.w.v. 230.000,-<br>
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
