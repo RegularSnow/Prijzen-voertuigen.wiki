@@ -17,6 +17,7 @@ Skyline GTR t.w.v. 230.000,- <br>
 Toyota Supra t.w.v. 230.000,-<br>
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
+Dodge Challenger SRT Hellcat Redeye 255.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000,-<br>
