@@ -12,12 +12,13 @@ zx10R t.w.v. 95.000,-<br>
 Aston Martin DBS t.w.v. 100000,- <br>
 Porsche Carrera 1973 t.w.v. 115.000,-<br>
 E63 AMG t.w.v. 130.000,- <br>
+Kawasaki Ninja H2 R t.w.v. 134.000,- <br>
 Giulia GTM t.w.v. 180.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
 Toyota Supra t.w.v. 230.000,-<br>
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
-Dodge Challenger SRT Hellcat Redeye 255.000,- <br>
+Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000,-<br>
