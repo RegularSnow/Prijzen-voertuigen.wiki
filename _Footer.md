@@ -3,6 +3,7 @@ Mazda MX-5 t.w.v. 25.000,-<br>
 golf 6 t.w.v. 40.000,- <br>
 golf 7 gti t.w.v. 45.000,- <br>
 2015 Ford Mustang GT t.w.v. 60.000,- <br>
+Peugeot 205 Turbo 16 t.w.v. 65.000,-<br>
 Nissan qashqai t.w.v. 55.000,- <br>
 Peugeot 205 Turbo 16 t.w.v. 65.000.-<br>
 Seat Ibiza 2022 t.w.v. 80000,- <br>
@@ -13,15 +14,18 @@ Aston Martin DBS t.w.v. 100000,- <br>
 Porsche Carrera 1973 t.w.v. 115.000,-<br>
 E63 AMG t.w.v. 130.000,- <br>
 Kawasaki Ninja H2 R t.w.v. 134.000,- <br>
-Giulia GTM t.w.v. 180.000,-<br>
+Audi S4 B5 t.w.v. 210.000,-<br>
+Audi TTRS T.W.V. 220.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
 Toyota Supra t.w.v. 230.000,-<br>
+Peugeot 206 WRC editie t.w.v. 233.000<br>
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
 Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000,-<br>
+Giulia GTR t.w.v. 290.000,-<br>
 BMW M5 16 t.w.v. 470.000,- <br>
 Amg GTBS t.w.v. 620.000,- <br>
 911gt3r t.w.v. 670.000,-<br>
