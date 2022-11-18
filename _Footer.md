@@ -18,7 +18,7 @@ Hayabusa Drag t.w.v. 150.000,-<br>
 Audi S4 B5 t.w.v. 210.000,-<br>
 Audi TTRS T.W.V. 220.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
-Toyota Supra t.w.v. 230.000,-<br>
+Toyota Supra t.w.v. 230.000,-<br> max snelheid 230km/h+-
 Peugeot 206 WRC editie t.w.v. 233.000<br> max snelheid 230km/h+-
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
