@@ -15,7 +15,7 @@ Porsche Carrera 1973 t.w.v. 115.000,-<br>
 E63 AMG t.w.v. 130.000,- <br>
 Kawasaki Ninja H2 R t.w.v. 134.000,- <br>
 Hayabusa Drag t.w.v. 150.000,-<br>
-Audi S4 B5 t.w.v. 210.000,-<br>
+Audi S4 B5 t.w.v. 210.000,- max snelheid 250km/h<br>
 Audi TTRS T.W.V. 220.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
 Toyota Supra t.w.v. 230.000,-<br> 
