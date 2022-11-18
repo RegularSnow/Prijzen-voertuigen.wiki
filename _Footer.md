@@ -27,7 +27,7 @@ Jeep TrackHawk t.w.v. 250.000,- <br>
 Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
-Aston Martin One-77 t.w.v. 280.000,-<br>
+Aston Martin One-77 t.w.v. 280.000, max snelheid 230km/h-<br>
 Giulia GTR t.w.v. 290.000,-<br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h +- <br>  
  
