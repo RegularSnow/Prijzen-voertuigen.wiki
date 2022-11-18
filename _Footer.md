@@ -28,7 +28,7 @@ G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000,-<br>
 Giulia GTR t.w.v. 290.000,-<br>
 BMW M5 16 t.w.v. 470.000,- <br>  max snelheid 280km/h +-
-Amg GTBS t.w.v. 620.000,- <br>
+Amg GTBS t.w.v. 620.000,- <br>   max snelheid 310km/h +-
 911gt3r t.w.v. 670.000,-<br> max snelheid 306km/h +-
 Ferrari F812 t.w.v. 770.000,-<br>
 RS6 ABT t.w.v. 750.000,-<br>
