@@ -18,8 +18,10 @@ Hayabusa Drag t.w.v. 150.000,-<br>
 Audi S4 B5 t.w.v. 210.000,-<br>
 Audi TTRS T.W.V. 220.000,-<br>
 Skyline GTR t.w.v. 230.000,- <br>
-Toyota Supra t.w.v. 230.000,-<br> max snelheid 230km/h+-
-Peugeot 206 WRC editie t.w.v. 233.000<br> max snelheid 230km/h+-
+Toyota Supra t.w.v. 230.000,-<br> 
+max snelheid 230km/h+-
+Peugeot 206 WRC editie t.w.v. 233.000<br> 
+max snelheid 230km/h+-<br> 
 Porsche Carrera1973 t.w.v. 250.000,-<br>
 Jeep TrackHawk t.w.v. 250.000,- <br>
 Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- <br>
@@ -27,9 +29,12 @@ rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000,-<br>
 Giulia GTR t.w.v. 290.000,-<br>
-BMW M5 16 t.w.v. 470.000,- <br>  max snelheid 280km/h +-
-Amg GTBS t.w.v. 620.000,- <br>   max snelheid 310km/h +-
-911gt3r t.w.v. 670.000,-<br> max snelheid 306km/h +-
+BMW M5 16 t.w.v. 470.000,- <br>  
+max snelheid 280km/h +-
+Amg GTBS t.w.v. 620.000,- <br>   
+max snelheid 310km/h +-
+911gt3r t.w.v. 670.000,-<br> 
+max snelheid 306km/h +-
 Ferrari F812 t.w.v. 770.000,-<br>
 RS6 ABT t.w.v. 750.000,-<br>
 Audi R8 2012 t.w.v. 1.400.000,-<br>
