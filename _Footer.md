@@ -16,14 +16,13 @@ Porsche Carrera 1973 t.w.v. 115.000,- max snelheid 245km/h<br>
 Kawasaki Ninja H2 R t.w.v. 134.000,- max snelheid 295km/h<br>
 Hayabusa Drag t.w.v. 150.000,- max snelheid 304km/h<br>
 Audi S4 B5 t.w.v. 210.000,- max snelheid 250km/h<br>
-Audi TTRS T.W.V. 220.000,-<br>
+Audi TTRS T.W.V. 220.000,- max snelheid 290km/h<br>
 E63 AMG t.w.v. 230.000,- max snelheid 265km/h<br>
 Skyline GTR t.w.v. 230.000,- max snelheid 280km/h <br>
-Toyota Supra t.w.v. 230.000,-<br> 
-max snelheid 230km/h+-
+Toyota Supra t.w.v. 230.000,- max snelheid 230km/h<br> 
 Peugeot 206 WRC editie t.w.v. 233.000,- max snelheid 230km/h<br> 
 Porsche Carrera1973 t.w.v. 250.000,-<br>
-Jeep TrackHawk t.w.v. 250.000,- <br>
+Jeep TrackHawk t.w.v. 250.000,- max snelheid 270km/h<br>
 Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- max snelheid 285km/h <br>
 BMW I8 t.w.v. 260.000,- max snelheid 260km/h<br>
 rs4avant t.w.v. 270.000,- max snelheid 255km/h<br>
