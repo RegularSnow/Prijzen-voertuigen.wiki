@@ -9,7 +9,7 @@ Peugeot 205 Turbo 16 t.w.v. 65.000.- max snelheid 240km/h<br>
 Seat Ibiza 2022 t.w.v. 80000,- max snelheid 235km/h <br>
 bmws19 t.w.v. 80.000,- max snelheid 285km/h<br>
 BMW M5 E34 t.w.v. 90000,- max snelheid 250km/h <br>
-zx10R t.w.v. 95.000,-<br>
+zx10R t.w.v. 95.000,- max snelheid 265km/h<br>
 Aston Martin DBS t.w.v. 100000,- max snelheid 238km/h <br>
 Yamaha R1 t.w.v. 105.000,- max snelheid 285km/h<br>
 Porsche Carrera 1973 t.w.v. 115.000,- max snelheid 245km/h<br>
