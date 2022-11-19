@@ -1,22 +1,22 @@
 Beetle 1974 t.w.v. 16.000,- <br>
 Mazda MX-5 t.w.v. 25.000,-<br>
-golf 6 t.w.v. 40.000,- <br>
-golf 7 gti t.w.v. 45.000,- <br>
-2015 Ford Mustang GT t.w.v. 60.000,- <br>
+golf 6 t.w.v. 40.000,- max snelheid 205km/h <br>
+golf 7 gti t.w.v. 45.000,- max snelheid 225km/h <br>
+2015 Ford Mustang GT t.w.v. 60.000,- max snelheid 195km/h <br>
 Peugeot 205 Turbo 16 t.w.v. 65.000,-<br>
 Nissan qashqai t.w.v. 55.000,- <br>
 Peugeot 205 Turbo 16 t.w.v. 65.000.-<br>
 Seat Ibiza 2022 t.w.v. 80000,- <br>
-bmws19 t.w.v. 80.000,-<br>
+bmws19 t.w.v. 80.000,- max snelheid 285km/h<br>
 BMW M5 E34 t.w.v. 90000,- <br>
 zx10R t.w.v. 95.000,-<br>
 Aston Martin DBS t.w.v. 100000,- <br>
 Porsche Carrera 1973 t.w.v. 115.000,-<br>
-E63 AMG t.w.v. 130.000,- <br>
 Kawasaki Ninja H2 R t.w.v. 134.000,- <br>
 Hayabusa Drag t.w.v. 150.000,-<br>
 Audi S4 B5 t.w.v. 210.000,- max snelheid 250km/h<br>
 Audi TTRS T.W.V. 220.000,-<br>
+E63 AMG t.w.v. 230.000,- max snelheid 265km/h<br>
 Skyline GTR t.w.v. 230.000,- <br>
 Toyota Supra t.w.v. 230.000,-<br> 
 max snelheid 230km/h+-
@@ -28,13 +28,12 @@ Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- <br>
 rs4avant t.w.v. 270.000,-<br>
 G63 AMG t.w.v. 272.000-<br>
 Aston Martin One-77 t.w.v. 280.000, max snelheid 230km/h-<br>
+Mercedes cla 45 t.w.v. 260.000,- max snelheid is 240km/h+-<br>
 Giulia GTR t.w.v. 290.000,-<br>
+BMW M8 t.w.v. 430.000,-  max snelheid 280km/h+- <br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h +- <br>  
- 
 Amg GTBS t.w.v. 620.000,- max snelheid 310km/h +- <br>   
- 
 911gt3r t.w.v. 670.000,- max snelheid 306km/h +-<br> 
- 
-Ferrari F812 t.w.v. 770.000,-<br>
+Ferrari F812 t.w.v. 770.000,- max snelheid 330km/h <br>
 RS6 ABT t.w.v. 750.000,-<br>
 Audi R8 2012 t.w.v. 1.400.000,-<br>
