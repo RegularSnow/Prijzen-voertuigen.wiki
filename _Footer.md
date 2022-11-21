@@ -33,6 +33,7 @@ BMW M8 t.w.v. 430.000,-  max snelheid 280km/h<br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h<br>  
 Amg GTBS t.w.v. 620.000,- max snelheid 310km/h<br>   
 911gt3r t.w.v. 670.000,- max snelheid 306km/h<br> 
+Porsche Taycan t.w.v. 830.000,- max snelheid 275km/h<br>
 Ferrari F812 t.w.v. 770.000,- max snelheid 330km/h<br>
 RS6 ABT t.w.v. 1.200,000,- max snelheid 320km/h<br>
 Audi R8 2012 t.w.v. 1.400.000,- max snelheid 320km/h<br>
