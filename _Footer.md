@@ -17,6 +17,7 @@ Kawasaki Ninja H2 R t.w.v. 134.000,- max snelheid 295km/h<br>
 Hayabusa Drag t.w.v. 150.000,- max snelheid 304km/h<br>
 Honda CRF1000L Africa Twin t.w.v. 230.000,- max snelheid 265km/h<br> 
 Peugeot 205 Turbo 16 t.w.v. 160.000.- max snelheid 240km/h<br>
+Honda Civic EK9 type R t.w.v. 170.000,- max snelheid 245km/h<br>
 Audi S4 B5 t.w.v. 210.000,- max snelheid 250km/h<br>
 Audi TTRS T.W.V. 220.000,- max snelheid 290km/h<br>
 E63 AMG t.w.v. 230.000,- max snelheid 265km/h<br>
