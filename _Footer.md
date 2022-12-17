@@ -43,4 +43,5 @@ Ferrari F812 t.w.v. 770.000,- max snelheid 330km/h<br>
 RS6 ABT t.w.v. 1.200,000,- max snelheid 320km/h<br>
 Porsche Panamera 2022 t.w.v. 1.300.000,- max snelheid 330km/h<br>
 Audi R8 2012 t.w.v. 1.400.000,- max snelheid 320km/h<br>
+Pagani Zonda R 2009 t.w.v. 1.700.000,- max snelheid 345km/h<br>
 
