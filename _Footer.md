@@ -38,6 +38,7 @@ Mercedes Mitsubishi GTO 1998 t.w.v. 285.000,- max snelheid is 240km/h<br>
 Giulia GTR t.w.v. 290.000,-<br>
 BMW M8 t.w.v. 430.000,-  max snelheid 280km/h<br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h<br>  
+BRABUS G Klasse G800 550.000,- max snelheid 250km/h<br> 
 Amg GTBS t.w.v. 620.000,- max snelheid 310km/h<br>   
 911gt3r t.w.v. 670.000,- max snelheid 306km/h<br> 
 Porsche Taycan t.w.v. 830.000,- max snelheid 275km/h<br>
