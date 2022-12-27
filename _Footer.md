@@ -27,6 +27,7 @@ Toyota Supra t.w.v. 230.000,- max snelheid 230km/h<br>
 Peugeot 206 WRC editie t.w.v. 233.000,- max snelheid 230km/h<br> 
 Porsche Carrera1973 t.w.v. 250.000,- max snelheid is 255km/h<br>
 Volkswagen Scirocco t.w.v. 280.000,- max snelheid is 265km/h<br>
+Mitsubishi Lancer Evolution IX Voltex t.w.v. 290.000,- max snelheid 260km/h<br>
 Jeep TrackHawk t.w.v. 250.000,- max snelheid 270km/h<br>
 Dodge Challenger SRT Hellcat Redeye t.w.v. 255.000,- max snelheid 285km/h <br>
 BMW I8 t.w.v. 260.000,- max snelheid 260km/h<br>
