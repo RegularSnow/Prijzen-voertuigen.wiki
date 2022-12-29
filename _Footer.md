@@ -4,7 +4,7 @@ Vespa Piaggio t.w.v. 40.000 max snelheid 136km/h<br>
 golf 6 t.w.v. 40.000,- max snelheid 205km/h <br>
 golf 7 gti t.w.v. 45.000,- max snelheid 225km/h <br>
 2010 KTM EXC 530 t.w.v. 50.000,- max snelheid 150km/h <br>
-2015 Ford Mustang GT t.w.v. 60.000,- max snelheid 195km/h <br>
+Dominator t.w.v. 60.000,- max snelheid 195km/h <br>
 Nissan qashqai t.w.v. 55.000,- max snelheid 203km/h <br>
 ford focus ST t.w.v. 75.000,- max snelheid is 300km/h+-<br>
 Seat Ibiza 2022 t.w.v. 80000,- max snelheid 235km/h <br>
@@ -13,6 +13,7 @@ BMW M5 E34 t.w.v. 90000,- max snelheid 250km/h <br>
 zx10R t.w.v. 95.000,- max snelheid 265km/h<br>
 Aston Martin DBS t.w.v. 100000,- max snelheid 238km/h <br>
 Yamaha R1 t.w.v. 105.000,- max snelheid 285km/h<br>
+2015 Ford Mustang GT t.w.v. 110.000,- max snelheid 230km/h <br>
 Porsche Carrera 1973 t.w.v. 115.000,- max snelheid 245km/h<br>
 Kawasaki Ninja H2 R t.w.v. 134.000,- max snelheid 295km/h<br>
 Hayabusa Drag t.w.v. 150.000,- max snelheid 304km/h<br>
