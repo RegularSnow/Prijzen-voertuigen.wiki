@@ -38,6 +38,7 @@ Aston Martin One-77 t.w.v. 280.000, max snelheid 230km/h-<br>
 Mercedes cla 45 t.w.v. 260.000,- max snelheid is 240km/h<br>
 Mitsubishi GTO 1998 t.w.v. 285.000,- max snelheid is 240km/h<br>
 Giulia GTR t.w.v. 290.000,-<br>
+Corvette C8 t.w.v. 340.000 273km/h,-<br>
 BMW M8 t.w.v. 430.000,-  max snelheid 280km/h<br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h<br>  
 BRABUS G Klasse G800 550.000,- max snelheid 250km/h<br> 
