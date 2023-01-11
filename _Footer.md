@@ -4,6 +4,7 @@ Vespa Piaggio t.w.v. 40.000 max snelheid 136km/h<br>
 golf 6 t.w.v. 40.000,- max snelheid 205km/h <br>
 golf 7 gti t.w.v. 45.000,- max snelheid 225km/h <br>
 2010 KTM EXC 530 t.w.v. 50.000,- max snelheid 150km/h <br>
+Piaggio Zip t.w.v. 60.000,- <br>
 Dominator t.w.v. 60.000,- max snelheid 195km/h <br>
 Nissan qashqai t.w.v. 55.000,- max snelheid 203km/h <br>
 ford focus ST t.w.v. 75.000,- max snelheid is 300km/h+-<br>
