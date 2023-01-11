@@ -7,6 +7,7 @@ golf 7 gti t.w.v. 45.000,- max snelheid 225km/h <br>
 Piaggio Zip t.w.v. 60.000,- <br>
 Dominator t.w.v. 60.000,- max snelheid 195km/h <br>
 Nissan qashqai t.w.v. 55.000,- max snelheid 203km/h <br>
+Gilera Runner t.w.v. 65.000,- <br>
 ford focus ST t.w.v. 75.000,- max snelheid is 300km/h+-<br>
 Seat Ibiza 2022 t.w.v. 80000,- max snelheid 235km/h <br>
 bmws19 t.w.v. 80.000,- max snelheid 285km/h<br>
