@@ -45,7 +45,7 @@ BMW M8 t.w.v. 430.000,-  max snelheid 280km/h<br>
 BMW M5 16 t.w.v. 470.000,- max snelheid 280km/h<br>  
 Nissan GTR R35 500.000,- max snelheid is 290km/h<br>
 BRABUS G Klasse G800 550.000,- max snelheid 250km/h<br>
-Audi R8 Spyder t.w.v. 600.000,- max snelheid 283km/h <br>
+Audi R8 Spyder t.w.v. 780.000,- max snelheid 283km/h <br>
 Amg GTBS t.w.v. 620.000,- max snelheid 310km/h<br>   
 911gt3r t.w.v. 670.000,- max snelheid 306km/h<br> 
 Porsche Taycan t.w.v. 830.000,- max snelheid 275km/h<br>
