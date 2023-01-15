@@ -56,7 +56,7 @@ Porsche Panamera 2022 t.w.v. 1.300.000,- max snelheid 330km/h<br>
 Audi R8 2012 t.w.v. 1.400.000,- max snelheid 320km/h<br>
 Mercedes Benz GT63S t.w.v. 1.500.000,- max snelheid 330km/h<br>
 Pagani Zonda R 2009 t.w.v. 1.700.000,- max snelheid 345km/h<br>
-Lamborghini SC20 ALLEEN CABRIO! t.w.v. 2.100.000 max snelheid 310km/h<br>
+Lamborghini SC20 ALLEEN CABRIO! t.w.v. 2.100.000,- max snelheid 310km/h<br>
 Lykan t.w.v. 2.250.000,- max snelheid 365km/h<br>
 McLaren 765LT t.w.v. 2.500.000,- max snelheid 355km/h <br>
 Agera one t.w.v. 2.800.000,- max snelheid is 360 km/h<br>
