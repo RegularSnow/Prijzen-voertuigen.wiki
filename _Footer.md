@@ -57,6 +57,7 @@ Audi R8 2012 t.w.v. 1.400.000,- max snelheid 320km/h<br>
 Mercedes Benz GT63S t.w.v. 1.500.000,- max snelheid 330km/h<br>
 Pagani Zonda R 2009 t.w.v. 1.700.000,- max snelheid 345km/h<br>
 Lykan t.w.v. 2.250.000,- max snelheid 365km/h<br>
-McLaren 765LT t.w.v. max snelheid 355km/h <br>
+McLaren 765LT t.w.v. 2.500.000,- max snelheid 355km/h <br>
 Agera one t.w.v. 2.800.000,- max snelheid is 360 km/h<br>
+McLaren 765LT Spider ALLEEN CABRIO! t.w.v. 3.000.000,- max snelheid is 370 km/h <br>
 
